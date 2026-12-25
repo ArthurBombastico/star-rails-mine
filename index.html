@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Star Rails Mine</title>
+<meta name="description" content="Star Rails Mine: a rede ferroviária do Minecraft criada por Lkazar.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Pixelify+Sans:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--ceu:#f2cdb6;--tinta:#2b1a12;--noite:#2c4183;--madeira:#b8763c;--madeira2:#8a5226;--pedra:#46433b;--claro:#fff3e8;--red:#d81f16}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ceu);color:var(--tinta);font:17px/1.6 "Atkinson Hyperlegible",Verdana,sans-serif;overflow-x:clip}
+h1,h2,h3,.placa,nav a{font-family:"Pixelify Sans","Courier New",monospace;font-weight:700;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(30px,4.4vw,42px);margin-bottom:16px;text-wrap:balance}h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:62ch}img{display:block;max-width:100%}
+.band{padding:clamp(36px,6vw,76px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
+.dois{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px);align-items:center}
+.placa{display:inline-block;padding:14px 20px 16px;color:var(--tinta);text-decoration:none;font-size:20px;background:repeating-linear-gradient(#0000 0 20px,#5a32141c 20px 23px),#c98a4b;box-shadow:inset 0 3px #e3aa6b,inset 0 -4px var(--madeira2),0 5px 0 #0005}
+a.placa:hover{background-color:#dda05d}
+:focus-visible{outline:4px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px #000}
+.foto{width:100%;padding:0;border:6px solid #1c1a17;background:#1c1a17;cursor:zoom-in;display:block}.foto img{width:100%;aspect-ratio:16/9;object-fit:cover}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#1c1a17;overflow-x:auto;scrollbar-width:none}
+nav div{display:flex;gap:4px;padding:8px;width:max-content;margin:auto}
+nav a{display:grid;justify-items:center;align-content:start;gap:5px;width:108px;padding:6px 4px 8px;font-size:15px;font-weight:500;text-align:center;color:#fff;text-decoration:none;background:#4a4740;border:4px solid;border-color:#2c2a26 #77736a #77736a #2c2a26}
+nav a i{width:38px;height:38px;background-size:cover;background-position:center;box-shadow:0 0 0 2px #0008}
+nav a:hover{background:#625e55}nav a[aria-current]{background:#8b867a;color:#14110d;font-weight:700;border-color:#fff}
+@media(max-width:600px){nav a{width:92px;font-size:14px}nav a i{width:28px;height:28px}}
+</style>
+<nav aria-label="Estações"><div id="abas"></div></nav>
+
+<main id="inicio">
+<style>
+.hero{position:relative;min-height:min(78vh,760px);display:flex;align-items:end;background:url(img/entrada.jpg) 50% 40%/cover}
+.hero .in{width:100%;padding:0 max(5vw,16px) 32px;max-width:none;margin:0}
+.hero .placa{padding:20px 26px 24px;max-width:560px}.hero p{font:17px/1.5 "Atkinson Hyperlegible",Verdana,sans-serif;margin:10px 0 0}
+.trilho{position:relative;height:64px;background:linear-gradient(#0000 14px,#8f8d88 14px 17px,#6b6964 17px 22px,#0000 22px 42px,#8f8d88 42px 45px,#6b6964 45px 50px,#0000 50px),repeating-linear-gradient(90deg,#0000 0 10px,#8a5a26 10px 24px,#5f3b15 24px 28px,#0000 28px 34px),#55524a;overflow:hidden}
+.carro{position:absolute;left:0;top:6px;width:86px;height:50px;background:#8d98a5;border:7px solid #b9c1c9;border-right-color:#77818d;border-bottom-color:#66707b;box-shadow:inset 0 0 0 5px #3d444c,inset 0 0 0 40px #4c545d;animation:vai 16s linear infinite}
+@keyframes vai{from{transform:translateX(-100px)}to{transform:translateX(100vw)}}
+</style>
+<header class="hero"><div class="in"><div class="placa"><h1>Star Rails Mine</h1><p>A rede ferroviária que liga torre, farm, base e Nether no nosso mundo de Minecraft. Criada por <b>Lkazar</b>.</p></div></div></header>
+<div class="trilho" aria-hidden="true"><div class="carro"></div></div>
+
+<section class="band"><div class="in dois"><div><h2>Você senta no carrinho, o trilho faz o resto</h2>
+<p>Andar a pé pelo mapa demora, escurece no caminho e sempre tem um buraco esperando. A Star Rails Mine resolve isso com túneis fechados, iluminados e com trilhos de ponta a ponta.</p>
+<p>Todas as linhas saem de uma estação central, embaixo da Lkazar's Tower. De lá você escolhe a placa do seu destino e embarca.</p>
+<a class="placa" href="#torre">Ir para a estação central</a></div>
+<button class="foto" data-z="corredor"><img src="img/corredor.jpg" alt="Vista de dentro do carrinho: túnel de pedra reto, com trilhos e tochas"></button></div></section>
+
+<style>
+.mapa{background:var(--noite);color:#fff}.rede{display:grid;grid-template-columns:auto 1fr;align-items:stretch;margin-top:28px}
+.hub{display:grid;place-content:center;text-align:center;max-width:210px;font-size:24px}
+.linha{display:flex;align-items:center;padding:14px 0}.linha .placa{flex:none;max-width:230px}
+.via{flex:1;height:30px;min-width:28px;background:linear-gradient(#0000 6px,#c9c7c0 6px 10px,#0000 10px 20px,#c9c7c0 20px 24px,#0000 24px),repeating-linear-gradient(90deg,#a06a2f 0 8px,#0000 8px 18px)}
+.roxa{background:linear-gradient(#0000 6px,#f0b8ff 6px 10px,#0000 10px 20px,#f0b8ff 20px 24px,#0000 24px),repeating-linear-gradient(90deg,#9b3df0 0 8px,#0000 8px 18px)}
+@media(max-width:760px){.rede{grid-template-columns:1fr}.hub{max-width:none}.linha{padding:10px 0 0}.linha .via{flex:0 0 32px}.linha .placa{flex:0 1 auto;font-size:17px;padding:12px}.linha .roxa{flex-basis:28px}}
+</style>
+<section class="band mapa"><div class="in"><h2>Mapa da rede</h2><p>Três linhas saem da central. A do portal continua do outro lado, no Nether. Toque em uma parada para conhecer.</p>
+<div class="rede"><a class="placa hub" href="#torre">Lkazar's Tower</a><div>
+<div class="linha"><span class="via"></span><a class="placa" href="#portal">Portal do Nether</a><span class="via roxa"></span><a class="placa" href="#nether">Nether</a></div>
+<div class="linha"><span class="via"></span><a class="placa" href="#farm">Farm de Ferro</a></div>
+<div class="linha"><span class="via"></span><a class="placa" href="#base">Lucas and Guloso's Base</a></div>
+</div></div></div></section>
+
+<style>
+.obra{background:var(--pedra);color:var(--claro)}.pecas{position:relative;border:6px solid #1c1a17}.pecas img{width:100%}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;background:var(--red);color:#fff;font:700 20px "Pixelify Sans",monospace;box-shadow:0 0 0 3px #fff}
+.pecas .n{position:absolute;transform:translate(-50%,-50%)}
+.obra ol{list-style:none;margin:0;padding:0;display:grid;gap:20px}.obra li{display:grid;grid-template-columns:34px 1fr;gap:16px}.obra li p{margin:0}
+</style>
+<section class="band obra"><div class="in"><h2>O que tem em cada estação</h2><div class="dois">
+<div class="pecas"><img src="img/pecas.jpg" alt="Carrinho encostado em um bloco de pedregulho, ao lado de trilhos e de uma tocha de redstone"><span class="n" style="left:22%;top:52%">1</span><span class="n" style="left:50%;top:50%">2</span><span class="n" style="left:67%;top:58%">3</span><span class="n" style="left:89%;top:37%">4</span></div>
+<ol><li><span class="n">1</span><div><h3>Bloco de parada</h3><p>Segura o carrinho no fim da linha. É nele que fica a placa com o destino.</p></div></li>
+<li><span class="n">2</span><div><h3>Carrinho</h3><p>Leva um passageiro por vez. Clique com o botão direito para entrar.</p></div></li>
+<li><span class="n">3</span><div><h3>Trilho elétrico</h3><p>O dourado com vermelho. Dá impulso na saída e aparece de novo no caminho para manter a velocidade.</p></div></li>
+<li><span class="n">4</span><div><h3>Tocha de redstone</h3><p>É a energia da rede. Fica ao lado do trilho elétrico e o mantém ligado.</p></div></li></ol></div></div></section>
+
+<section class="band"><div class="in dois"><button class="foto" data-z="porta"><img src="img/porta.jpg" alt="Porta de ferro com duas placas: Fim do Corredor da Lkazar's Tower e Início da rede de transporte Star Rails Mine"></button>
+<div><h2>Lkazar, quem criou a rede</h2><p>Lkazar projetou e construiu a Star Rails Mine: abriu os túneis, assentou os trilhos, levou energia e colocou as placas.</p><p>A rede começa na porta de casa. Onde termina o corredor da Lkazar's Tower, uma placa avisa: início da rede de transporte Star Rails Mine.</p></div></div></section>
+</main>
+
+<style>
+.est{color:#fff}.topo{position:relative;min-height:min(66vh,640px);display:flex;align-items:end;background-size:cover;background-position:center;padding:32px max(5vw,16px)}
+.topo .placa{padding:18px 26px 22px}.est dl{margin:0;display:grid;gap:14px}.est dt{font-size:15px;opacity:.85}.est dd{margin:0;font:700 22px/1.2 "Pixelify Sans",monospace}
+.lead{font-size:20px}.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}figure{margin:0}figcaption{padding-top:8px}
+.troca{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+dialog{border:0;padding:0;background:#1c1a17;max-width:96vw;max-height:94vh;margin:auto}dialog::backdrop{background:#000c}dialog img{max-height:82vh}dialog button{width:100%;min-height:48px;border:0;background:#1c1a17;color:#fff;font:700 18px "Pixelify Sans",monospace;cursor:pointer}
+footer{background:#1c1a17;color:#e9dccf}footer p{margin:0;font-size:15px}
+</style>
+<main id="estacao" class="est" hidden></main>
+<footer class="band"><div class="in dois"><h2 style="margin:0">Star Rails Mine</h2><p>Rede ferroviária fictícia, construída por Lkazar no Minecraft. Projeto de fã, sem ligação com a Mojang ou a Microsoft.</p></div></footer>
+<dialog id="zoom" aria-label="Foto ampliada"><img alt=""><button>Fechar</button></dialog>
+
+<script>{
+const E={
+torre:{nome:"Lkazar's Tower",cor:'#46433b',capa:'central',lead:'A estação central. Toda viagem começa aqui.',
+ texto:['Fica no fim do corredor da Lkazar\'s Tower, atrás das portas de ferro. É uma sala ampla de pedra, com um ponto de embarque para cada linha.','Cada embarque tem um bloco com placa. Leia o destino, entre no carrinho e siga viagem.'],
+ info:[['Onde fica','No subsolo da torre'],['Linhas','Portal do Nether, Farm de Ferro e Lucas and Guloso\'s Base']],
+ fotos:[['porta','A entrada: fim do corredor, início da rede'],['central','Os embarques, cada um com a sua placa']]},
+portal:{nome:'Portal do Nether',cor:'#3a1766',capa:'portal',lead:'O fim da linha neste mundo e o começo da linha no outro.',
+ texto:['O carrinho para a poucos passos de um portal de obsidiana. Desça, atravesse o roxo e continue a viagem do outro lado.','No caminho, uma parte do túnel passa ao lado de uma caverna aberta. A mureta de pedregulho mantém o carrinho seguro.'],
+ info:[['Vem de','Lkazar\'s Tower'],['Continua para','Nether']],
+ fotos:[['tunel','Saída pelo túnel iluminado'],['caverna','O trecho ao lado da caverna'],['fimtunel','O portal aparece no fim do túnel']]},
+nether:{nome:'Nether',cor:'#4a1013',capa:'nether',lead:'A linha mais bonita e mais perigosa da rede.',
+ texto:['Do lado de lá do portal, os trilhos sobem pela rocha vermelha e entram em um túnel escuro. Depois a vista se abre: colunas de basalto, pedra luminosa e lava logo abaixo.','As tochas de redstone marcam o caminho. Fique dentro do carrinho até o fim: aqui, descer no meio da linha é má ideia.'],
+ info:[['Vem de','Portal do Nether'],['Atenção','Lava e trechos abertos']],
+ fotos:[['netherportal','Chegada pelo portal'],['netherplataforma','A plataforma de embarque'],['nethersubida','A primeira subida'],['nethertunel','Dentro do túnel vermelho'],['basalto','O corredor escuro de pedra'],['basalto2','Trecho com janelas para fora']]},
+farm:{nome:'Farm de Ferro',cor:'#2c4183',capa:'estacao',lead:'A estação ao ar livre, no pé da montanha.',
+ texto:['Depois de um longo túnel, o carrinho sai para a luz do dia e para em um pátio de pedregulho com paredes de vidro. No fim da tarde, o sol se põe bem em frente.','É a parada para buscar ferro, o material dos trilhos e dos carrinhos. Para voltar, embarque na placa Lkazar\'s Tower.'],
+ info:[['Vem de','Lkazar\'s Tower'],['Bom para','Buscar ferro e ver o pôr do sol']],
+ fotos:[['descida','A descida logo no começo'],['corredor','O corredor reto'],['saida','A saída para a superfície'],['entrada','A entrada, com a placa da rede']]},
+base:{nome:"Lucas and Guloso's Base",cor:'#6d3d1a',capa:'placalucas',lead:'A linha dos vizinhos: direto para a base do Lucas e do Guloso.',
+ texto:['O embarque fica no meio da estação central. Procure o bloco com a placa Lucas and Guloso\'s Base, ao lado da tocha de redstone.','É o jeito mais fácil de fazer uma visita, levar itens ou combinar a próxima construção.'],
+ info:[['Vem de','Lkazar\'s Tower'],['Bom para','Visitar os amigos']],
+ fotos:[['placalucas','A placa do embarque, ao centro']]}};
+const $=i=>document.getElementById(i),K=Object.keys(E),src=f=>`img/${f}.jpg`;
+$('abas').innerHTML=[['inicio','Início','entrada'],...K.map(k=>[k,E[k].nome,E[k].capa])].map(([k,n,f])=>`<a href="#${k}" data-k="${k}"><i style="background-image:url(${src(f)})"></i>${n}</a>`).join('');
+function mostra(rola){
+ const k=location.hash.slice(1),e=Object.hasOwn(E,k)&&E[k];
+ $('inicio').hidden=!!e;$('estacao').hidden=!e;
+ if(e){const i=K.indexOf(k),a=K[i-1],p=K[i+1];$('estacao').style.background=e.cor;
+ $('estacao').innerHTML=`<header class="topo" style="background-image:url(${src(e.capa)})"><h1 class="placa" style="font-size:clamp(32px,6vw,52px)">${e.nome}</h1></header><div class="trilho" aria-hidden="true"><div class="carro"></div></div>
+ <section class="band"><div class="in dois"><div><p class="lead"><b>${e.lead}</b></p>${e.texto.map(t=>`<p>${t}</p>`).join('')}</div><dl>${e.info.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div></section>
+ <section class="band" style="background:#0004"><div class="in"><h2>${e.fotos.length>1?'A viagem em fotos':'Como achar o embarque'}</h2><div class="gal">${e.fotos.map(([f,l])=>`<figure><button class="foto" data-z="${f}"><img loading="lazy" src="${src(f)}" alt="${l}"></button><figcaption>${l}</figcaption></figure>`).join('')}</div></div></section>
+ <div class="band"><div class="in troca"><a class="placa" href="#${a||'inicio'}">← ${a?E[a].nome:'Início'}</a><a class="placa" href="#${p||'inicio'}">${p?E[p].nome:'Início'} →</a></div></div>`}
+ for(const t of document.querySelectorAll('nav a')){const on=t.dataset.k===(e?k:'inicio');on?t.setAttribute('aria-current','page'):t.removeAttribute('aria-current');
+  if(on){const n=document.querySelector('nav');n.scrollLeft=t.offsetLeft-(n.clientWidth-t.offsetWidth)/2}}
+ if(rola)scrollTo(0,0)}
+addEventListener('hashchange',()=>mostra(true));mostra();
+const z=$('zoom');
+document.addEventListener('click',ev=>{const b=ev.target.closest('[data-z]');if(b){const i=z.querySelector('img');i.src=src(b.dataset.z);i.alt=b.querySelector('img').alt;z.showModal()}else if(z.open)z.close()});
+}</script></body></html>
